@@ -1,0 +1,28 @@
+{
+  "name": "qwen-code-akira",
+  "version": "1.0.0",
+  "description": "IDE de programação com IA autônoma - Engenheiro de Software Autônomo",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ide",
+    "ai",
+    "autonomous",
+    "developer",
+    "code-generation",
+    "software-engineering"
+  ],
+  "author": "QWEN-CODE-AKIRA Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.15.21",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  }
+}
